@@ -2,7 +2,7 @@
 
 [PageSpeed Insights!](https://developers.google.com/speed/pagespeed/insights/) is used to measure the performance.
 
-### Measure with ngrok
+### Measures with ngrok
 
 1. Download and install [ngrok](https://ngrok.com/) to make the local server accessible remotely.
 
@@ -13,30 +13,36 @@
 
 1. Copy the public URL ngrok gives you and try running it through PageSpeed Insights!
 
-Before the optimizations, I measured these performance for 
+Before the optimizations, I measured these performances : 
 
-**Mobile**
+![pageSpeedInsightsWithNgrokMobileBeforeOpt.png](https://raw.githubusercontent.com/rachkoud/frontend-nanodegree-mobile-portfolio/optimization/wiki/images/pageSpeedInsightsWithNgrokMobileBeforeOpt.png)
 
-**Desktop**
+![pageSpeedInsightsWithNgrokDesktopBeforeOpt.png](https://raw.githubusercontent.com/rachkoud/frontend-nanodegree-mobile-portfolio/optimization/wiki/images/pageSpeedInsightsWithNgrokDesktopBeforeOpt.png)
 
-After the optimizations, I measured these performance for 
+I measured these performances after the optimizations :
 
-**Mobile**
+![pageSpeedInsightsWithNgrokMobileAfterOpt.png](https://raw.githubusercontent.com/rachkoud/frontend-nanodegree-mobile-portfolio/optimization/wiki/images/pageSpeedInsightsWithNgrokMobileAfterOpt.png)
 
-**Desktop**
+![pageSpeedInsightsWithNgrokDesktopAfterOpt.png](https://raw.githubusercontent.com/rachkoud/frontend-nanodegree-mobile-portfolio/optimization/wiki/images/pageSpeedInsightsWithNgrokDesktopAfterOpt.png)
 
-### Measure with github pages
+*In this scenario, the performance depends on your connection.*
 
-The url of github page is [http://rachkoud.github.io/frontend-nanodegree-mobile-portfolio/dist/index.html](http://rachkoud.github.io/frontend-nanodegree-mobile-portfolio/dist/index.html), I measured these performance after the optimizations for :
+### Measures with github pages
 
-**Mobile**
+The url of github page is [http://rachkoud.github.io/frontend-nanodegree-mobile-portfolio/dist/index.html](http://rachkoud.github.io/frontend-nanodegree-mobile-portfolio/dist/index.html), I measured theses performance after the optimizations :
 
-**Desktop**
+![pageSpeedInsightsWithGithubPagesMobileAfterOpt.png](https://raw.githubusercontent.com/rachkoud/frontend-nanodegree-mobile-portfolio/optimization/wiki/images/pageSpeedInsightsWithGithubPagesMobileAfterOpt.png)
 
-### Measure with Heroku
+![pageSpeedInsightsWithGithubPagesDesktopAfterOpt.png](https://raw.githubusercontent.com/rachkoud/frontend-nanodegree-mobile-portfolio/optimization/wiki/images/pageSpeedInsightsWithGithubPagesDesktopAfterOpt.png)
 
-I've installed the online porfolio as a nodejs app in Heroku and finally get 100/100 score!
+*In this scenario, we can't control the server, so we can fix the last warnings.*
 
-**Mobile**
+### Measures with Heroku
 
-**Desktop**
+I've installed the online porfolio as a nodejs app in Heroku and finally get the score 100/100! You will find more information here [to setup Heroku](https://github.com/rachkoud/frontend-nanodegree-mobile-portfolio/wiki/Heroku-Setup). I measured theses performance after the optimizations :
+
+![pageSpeedInsightsWithHerokuMobileAfterOpt.png](https://raw.githubusercontent.com/rachkoud/frontend-nanodegree-mobile-portfolio/optimization/wiki/images/pageSpeedInsightsWithHerokuMobileAfterOpt.png)
+
+![pageSpeedInsightsWithHerokuDesktopAfterOpt.png](https://raw.githubusercontent.com/rachkoud/frontend-nanodegree-mobile-portfolio/optimization/wiki/images/pageSpeedInsightsWithHerokuDesktopAfterOpt.png)
+
+*The application must be loaded one time to get the best performance.*
